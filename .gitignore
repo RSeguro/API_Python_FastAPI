@@ -1,0 +1,45 @@
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+
+# Arquivos de Cache e Compilação
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Arquivos de Configuração Sensíveis
+.env
+.flaskenv
+
+# Logs
+*.log
+
+# Arquivos de Banco de Dados Locais
+*.db
+*.sqlite3
+
+# Arquivos de IDE e Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Arquivos de Teste e Cobertura
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Artefatos de Build e Distribuição
+build/
+dist/
+*.egg-info/
+
+# Outros
+.DS_Store
+Thumbs.db
+
+# FastAPI específicos (se aplicável)
+# Se você estiver usando algum arquivo de configuração gerado pelo FastAPI que não deve ser versionado, adicione aqui.
+# Exemplo: arquivos de dados temporários ou de cache de OpenAPI gerados durante o desenvolvimento.
